@@ -1,0 +1,64 @@
+{
+  "site": {
+    "brand": "Sample Venue Tickets",
+    "domain": "sample-venue-tickets.test",
+    "title": "Sample Venue Tickets | Upcoming Events and Dates",
+    "description": "Upcoming events at Sample Arena and Sample Amphitheater, listed as of {snapshot}. Independent resale guide with links to checkout.",
+    "headline": "Sample Venue tickets. Every date in one place.",
+    "lede": "Upcoming shows and games at Sample Arena and Sample Amphitheater, refreshed daily. All names and dates on this example site are made-up SAMPLE data.",
+    "timezone": "America/Denver",
+    "theme_color": "#0e1118"
+  },
+  "operator": {
+    "name": "Example Ticketing LLC",
+    "address": "100 Example Way, Suite 1, Sampletown, ST 00000",
+    "support_phone": "555-555-0100"
+  },
+  "storefront": {
+    "base_url": "https://shop.example.test",
+    "search_path": "/listings/?q={q}",
+    "guarantee_path": "/guarantee/"
+  },
+  "source": { "adapter": "file", "path": "events.sample.json" },
+  "preview_per_venue": 3,
+  "featured_limit": 4,
+  "venues": [
+    {
+      "slug": "sample-arena",
+      "name": "Sample Arena",
+      "place": "1 Arena Plaza, Sampletown",
+      "blurb": "Indoor concerts, hockey and family shows."
+    },
+    {
+      "slug": "sample-amphitheater",
+      "name": "Sample Amphitheater",
+      "place": "2 Hillside Road, Sampletown",
+      "blurb": "Open-air summer concerts."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is {brand} the website of a venue or team?",
+      "a": "No. {brand} is an independent ticket resale site operated by {operator}. It is not affiliated with, endorsed by or operated by any venue, team, league or performer named on this page."
+    },
+    {
+      "q": "Which events are listed here?",
+      "a": "This page lists upcoming events with tickets on the storefront, as of {snapshot}, at Sample Arena and Sample Amphitheater. Dates and availability change throughout the day."
+    },
+    {
+      "q": "Can ticket prices be higher than face value?",
+      "a": "Yes. Sellers set the prices, so a ticket can cost more or less than its face value. The storefront shows the full price, including required fees, before you pay."
+    },
+    {
+      "q": "Who runs {brand}?",
+      "a": "{brand} is operated by {operator}, {address}. Customer support: {phone}. Orders are placed on the storefront."
+    }
+  ],
+  "legal": {
+    "banner": "{brand} is an independent ticket resale site. It is not a venue, team or box office. Ticket prices are set by sellers and may be above or below face value.",
+    "notice": "This site is not Sample Arena, Sample Amphitheater, or any performer, team, promoter or box office. Event names identify events only. This is a secondary market, and prices may be above or below original face value. The total price, including required fees, is shown before you pay."
+  },
+  "qa": {
+    "allowed_hosts": []
+  }
+}
