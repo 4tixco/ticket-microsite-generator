@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="{{lang}}">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+<link rel="canonical" href="{{canonical}}">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="{{theme_color}}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{brand}}">
+<meta property="og:url" content="{{canonical}}">
+<meta property="og:title" content="{{title}}">
+<meta property="og:description" content="{{description}}">
+<link rel="stylesheet" href="/styles.css?v={{version}}">
+{{analytics}}
+<script type="application/ld+json">{{graph_jsonld}}</script>
+<script type="application/ld+json">{{faq_jsonld}}</script>
+</head>
+<body>
+<div class="legal-bar" role="note">{{legal_banner}} <a href="#notice">Full notice</a> · <a href="tel:{{phone_href}}">{{phone}}</a></div>
+<header class="top"><a class="logo" href="/">{{brand}}</a><nav>{{nav}}<a href="#faq">FAQ</a></nav></header>
+<main>
+<section class="hero">
+<h1>{{headline}}</h1>
+<p class="sub">{{lede}}</p>
+<form class="search" action="{{search_action}}" method="get" role="search">
+<label for="q" class="sr">Search tickets</label>
+<input id="q" name="q" type="search" autocomplete="off" placeholder="Artist, team or venue">
+<button type="submit">Search</button>
+</form>
+<p class="meta"><a href="{{guarantee_url}}">Buyer protection</a> · Listings as of {{snapshot}}</p>
+</section>
+<section class="block" id="featured"><h2>Coming up soon</h2>
+<ul class="events">{{featured}}</ul></section>
+{{venue_sections}}
+<section class="block" id="faq"><h2>Frequently asked questions</h2>{{faq}}</section>
+<section class="block" id="notice"><h2>Ticket resale notice</h2><p class="small">{{notice}} Checkout is completed on <a href="{{storefront_url}}">the storefront</a>, operated by {{operator}}, {{address}}. Support: <a href="tel:{{phone_href}}">{{phone}}</a>.</p></section>
+</main>
+<footer class="foot"><div><b>{{operator}}</b><br>{{address}}<br>Support: <a href="tel:{{phone_href}}">{{phone}}</a></div>
+<div>Tickets are sold on the resale market through <a href="{{storefront_url}}">the storefront</a>.<br>Last updated {{snapshot}}.</div></footer>
+<script>(function(){
+// Hide rows whose date has passed (in the site's time zone) so a stale date never shows after the event.
+var tz="{{timezone}}",n=new Date(new Date().toLocaleString('en-US',{timeZone:tz})),
+d=n.getFullYear()+'-'+('0'+(n.getMonth()+1)).slice(-2)+'-'+('0'+n.getDate()).slice(-2);
+document.querySelectorAll('[data-date]').forEach(function(el){if(el.getAttribute('data-date')<d)el.hidden=true;});
+})();</script>
+</body>
+</html>
