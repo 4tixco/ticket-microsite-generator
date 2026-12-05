@@ -1,0 +1,38 @@
+/* Generic dark theme for generated event microsites. Replace freely. */
+:root{--bg:#0e1118;--card:#171b26;--ink:#eef0f6;--mute:#9aa3b8;--accent:#ffb020;--line:#262c3b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--accent)}
+.sr{position:absolute;left:-9999px}
+.legal-bar{background:#06080d;color:var(--mute);font-size:13px;padding:8px 16px;text-align:center}
+.top{display:flex;gap:24px;align-items:center;flex-wrap:wrap;padding:14px 20px;border-bottom:1px solid var(--line)}
+.logo{font-weight:800;font-size:20px;color:var(--ink);text-decoration:none}
+.top nav{display:flex;gap:16px;flex-wrap:wrap;font-size:14px}
+.top nav a{color:var(--mute);text-decoration:none}
+main{max-width:980px;margin:0 auto;padding:0 20px 40px}
+.hero{padding:48px 0 24px}
+.hero h1{font-size:clamp(30px,6vw,52px);line-height:1.1;margin:0 0 12px}
+.sub{color:var(--mute);max-width:640px}
+.search{display:flex;gap:8px;margin:20px 0 8px;max-width:520px}
+.search input{flex:1;padding:12px 14px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.search button,.buy,.more{background:var(--accent);color:#1a1200;border:0;border-radius:8px;padding:10px 16px;font-weight:700;text-decoration:none;cursor:pointer}
+.more{display:inline-block;background:transparent;color:var(--accent);padding:0;font-weight:600}
+.meta,.small{color:var(--mute);font-size:14px}
+.block{padding:28px 0;border-top:1px solid var(--line)}
+.block h2{margin:0 0 6px;font-size:26px}
+.lede{color:var(--mute);margin:0 0 14px}
+.events{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.ev{display:flex;gap:14px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.ev[hidden]{display:none}
+.ev-date{min-width:54px;text-align:center;line-height:1.1}
+.ev-date span{display:block;font-size:12px;text-transform:uppercase;color:var(--accent)}
+.ev-date b{font-size:24px}
+.ev-date small{display:block;color:var(--mute);font-size:11px}
+.ev-main{flex:1}
+.ev-main h3{margin:0;font-size:17px}
+.ev-meta{margin:2px 0 0;color:var(--mute);font-size:14px}
+.empty{color:var(--mute)}
+details{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:8px 0}
+summary{cursor:pointer;font-weight:600}
+.foot{display:flex;gap:24px;flex-wrap:wrap;justify-content:space-between;max-width:980px;margin:0 auto;padding:24px 20px;border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+@media(max-width:560px){.ev{flex-wrap:wrap}.buy{width:100%;text-align:center}}

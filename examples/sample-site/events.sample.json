@@ -1,0 +1,15 @@
+{
+  "_note": "SAMPLE DATA ONLY. Every performer, venue, date and URL here is invented for demonstration. days_from_today keeps the example always in the future; real feeds use an ISO 'date'.",
+  "events": [
+    {"id": "1001", "venue": "sample-arena", "title": "The Sample Band", "days_from_today": 9, "time": "7:30 PM", "url_path": "/tickets/1001/the-sample-band/"},
+    {"id": "1002", "venue": "sample-arena", "title": "Sample City Foxes vs Example Town Owls", "days_from_today": 14, "time": "7:00 PM", "url_path": "/tickets/1002/sample-city-foxes-vs-example-town-owls/"},
+    {"id": "1003", "venue": "sample-arena", "title": "Demo Family Circus", "days_from_today": 21, "time": "2:00 PM", "url_path": "/tickets/1003/demo-family-circus/"},
+    {"id": "1004", "venue": "sample-arena", "title": "Sample City Foxes vs Placeholder Peaks", "days_from_today": 30, "time": "7:00 PM", "url_path": "/tickets/1004/sample-city-foxes-vs-placeholder-peaks/"},
+    {"id": "1005", "venue": "sample-arena", "title": "Fictional Strings Orchestra", "days_from_today": 45, "time": "8:00 PM", "url_path": "/tickets/1005/fictional-strings-orchestra/"},
+    {"id": "1006", "venue": "sample-arena", "title": "Past Event That Must Not Show", "days_from_today": -3, "time": "8:00 PM", "url_path": "/tickets/1006/past-event/"},
+    {"id": "2001", "venue": "sample-amphitheater", "title": "Imaginary Sunset Festival", "days_from_today": 120, "time": "5:00 PM", "url_path": "/tickets/2001/imaginary-sunset-festival/"},
+    {"id": "2002", "venue": "sample-amphitheater", "title": "Mock Rock Revival", "days_from_today": 135, "time": "7:00 PM", "url_path": "/tickets/2002/mock-rock-revival/"},
+    {"id": "2003", "venue": "sample-amphitheater", "title": "Example Jazz Nights", "days_from_today": 150, "dates": 4, "url_path": "/tickets/2003/example-jazz-nights/"},
+    {"id": "2004", "venue": "sample-amphitheater", "title": "Pretend Pop Tour", "days_from_today": 200, "time": "7:30 PM", "url_path": "/tickets/2004/pretend-pop-tour/"}
+  ]
+}
