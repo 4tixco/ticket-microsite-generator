@@ -1,0 +1,14 @@
+# build output and local state
+dist/
+packs/
+*.pyc
+__pycache__/
+.msgen-state.json
+
+# secrets: never commit these
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_*
